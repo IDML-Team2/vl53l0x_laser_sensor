@@ -6,7 +6,7 @@ import busio
 import digitalio
 
 # One XSHUT pin per sensor. Leave empty if you only have one sensor.
-XSHUT_PINS = board.D5 #[board.D5]   # header pin 29
+XSHUT_PINS = [board.D5] #[board.D5]   # header pin 29
 
 i2c = busio.I2C(board.SCL, board.SDA)
 
