@@ -27,7 +27,7 @@ else:
         x.value = True
         time.sleep(0.01)
         sensor = adafruit_vl53l0x.VL53L0X(i2c)
-        sensor.set_address(0x30 + i)
+        sensor.set_address(0x29 + i) #I just changed it ot 0x29 just for now it shouls be 30
         sensors.append(sensor)
 
 try:
